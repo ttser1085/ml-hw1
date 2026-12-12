@@ -11,6 +11,8 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+Для ноутбука дополнительно: `pip install -r requirements-notebook.txt`. Эти пакеты не нужны приложению и не ставятся на Streamlit Cloud: `ydata-profiling` тянет `numba`, а он не собирается на Python 3.14.
+
 Модель и параметры предобработки лежат в `model.pickle`. Исходные таблицы и выборка для графиков — в `data/`.
 
 ## Состав
